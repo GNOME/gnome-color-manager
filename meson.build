@@ -1,7 +1,7 @@
 project('gnome-color-manager', 'c',
   version : '3.36.3',
   license : 'GPL-2.0+',
-  default_options : ['warning_level=1'],
+  default_options : ['warning_level=2'],
   meson_version : '>=0.46.0'
 )
 
@@ -18,7 +18,6 @@ test_args = [
   '-Wclobbered',
   '-Wdeclaration-after-statement',
   '-Wempty-body',
-  '-Wextra',
   '-Wformat=2',
   '-Wformat-nonliteral',
   '-Wformat-security',
